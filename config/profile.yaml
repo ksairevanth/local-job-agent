@@ -1,0 +1,72 @@
+name:
+  first: John
+  last: Doe
+contact:
+  email: john.doe@example.com
+  phone: "+91 90000 00000"
+location:
+  city: Bengaluru
+  state: Karnataka
+  country: India
+links:
+  linkedin: https://www.linkedin.com/in/john-doe-example/
+  github: https://github.com/john-doe-example
+  portfolio: TODO
+resume_path: data\resumes\John_Doe_Resume.pdf
+current_title: AI Engineer
+current_company: Example Corp
+years_experience: 5
+ai_experience_since: 2022-06
+team_size_led: 3
+experience:
+  - company: Example Corp
+    title: AI Engineer
+    start: 2022-06
+    end: null
+    skills: [genai, llm, rag, langchain, prompt engineering, fine-tuning, fastapi, python, pinecone, docker, kubernetes,
+             github actions, ci/cd, aws, rest api, monitoring]
+  - company: Acme Analytics
+    title: Software Engineer
+    start: 2019-07
+    end: 2022-05
+    skills: [python, machine learning, scikit-learn, pandas, postgresql, redis, data pipelines, rest api, recommendation systems]
+affirmed_skills: [cross-functional collaboration, stakeholder communication, mentoring, model deployment]
+skill_years:
+  python: TODO
+  sql: TODO
+  aws: 3
+veteran: false
+declarations:
+  family_at_company: false
+  background_check_consent: true
+  certification_agree: true
+  signature_name: John Doe
+notice_period: 30 days
+notice_period_days: 30
+availability: 30 days notice
+current_ctc: "10 LPA"
+expected_ctc: "14 LPA"
+work_authorization:
+  india: true
+  needs_sponsorship: false
+willing_to_relocate: TODO
+education:
+  - degree: B.Tech in Computer Science
+    school: Example Institute of Technology
+    years: 2015-2019
+    grade: 8.0 CGPA
+certifications:
+  - AWS Certified Machine Learning - Specialty
+skills:
+  - LLMs, RAG, AI agents, LangChain, prompt engineering, fine-tuning
+  - Python (FastAPI, Flask), SQL, PyTorch, Scikit-learn, Pandas
+  - PostgreSQL, Redis, Pinecone
+  - AWS, Docker, Kubernetes, GitHub Actions, CI/CD
+answers:
+  why_this_role: "I am interested in the {title} role at {company} because it matches my experience building production LLM and RAG applications with FastAPI, Docker and Kubernetes."
+  gender: TODO
+  how_did_you_hear: Job Board
+never_auto_answer:
+  - legal status / visa
+  - salary negotiation
+  - anything not covered above

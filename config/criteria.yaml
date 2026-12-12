@@ -1,0 +1,49 @@
+roles:
+  - AI Engineer
+  - ML Engineer
+keywords_include: [LLM, RAG, GenAI, Python]
+management_roles: []
+management_fields: []
+keywords_exclude: [intern, internship, unpaid]
+locations: [Bengaluru, Remote India]
+min_pay_lpa: TODO
+excluded_companies: []
+skip_contract_roles: false
+min_score_to_notify: 70
+auto_submit: false
+use_local_llm_for_answers: false
+use_local_llm: false
+max_years_required: 10
+max_applications_per_day: 10
+
+# Choose your own recruitment sites. Nothing is searched until you add some.
+
+sources: []
+# sources: [greenhouse, lever]   -> job platforms to read; forms can be filled on greenhouse
+
+companies: {}
+# companies:
+#   greenhouse: [example-company]   -> https://job-boards.greenhouse.io/example-company
+#   lever: [example-company]        -> https://jobs.lever.co/example-company
+
+scrape:
+  max_pages_per_run: 15
+  career_pages: []
+  # career_pages: [https://careers.example.com/jobs]
+
+search:
+  max_queries: 12
+  max_results: 10
+  sites: []
+  # sites: [careers.example.com, ""]   -> "" means a search with no site filter
+
+apify:
+  actor: apify/rag-web-browser
+  min_credit_usd: 0.05
+  max_items: 10
+  queries: []
+  # queries: [https://jobs.example.com/ai-engineer, AI Engineer jobs Bengaluru]
+  run_input:
+    query: "{query}"
+    maxResults: 3
+    outputFormats: [markdown]

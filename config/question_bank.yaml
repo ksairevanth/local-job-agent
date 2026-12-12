@@ -1,0 +1,13 @@
+questions:
+- question: How many years of experience do you have in Terraform?
+  options: []
+  answer: ''
+  seen_at:
+  - Example Corp
+- question: Are you comfortable working in rotational shifts?
+  options:
+  - 'Yes'
+  - 'No'
+  answer: 'No'
+  seen_at:
+  - Acme Analytics

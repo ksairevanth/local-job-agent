@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.db
+*.pdf
+*.xlsx
+__pycache__/
+venv/
+.venv/
+.vscode/
+.idea/
+logs/
+data/
